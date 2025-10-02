@@ -1,0 +1,127 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #CBDCEB;
+    color: #03001C;
+}
+
+.navbar-brand {
+    font-weight: 700;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 600;
+    color: #03001C !important;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #007bff !important;
+    transform: translateY(-2px);
+}
+
+.navbar-nav .nav-link.active {
+    color: #007bff !important;
+    border-bottom: 2px solid #007bff;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #e9ecef, #9365DB);
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s ease-out;
+}
+
+.hero-section h1 {
+    font-weight: 700;
+}
+        
+.profile-img {
+    max-width: 300px; /* Batas lebar maksimum */
+    height: 300px; /* Atur tinggi gambar agar kotak */
+    object-fit: cover; /* Penting! Memastikan gambar memenuhi area tanpa terdistorsi */
+    border: 5px solid #9112BC;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+        
+.profile-img:hover {
+    transform: scale(1.05);
+}
+
+.section-title {
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background-color: #007bff;
+}
+
+.card-custom {
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.card-custom:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px #007bff;
+}
+
+.list-group-item-custom {
+    background-color: #A3CCDA;
+    border-radius: 0.75rem;
+    border: none;
+    margin-bottom: 10px;
+    padding: 15px 20px;
+    transition: background-color 0.3s ease;
+}
+
+.list-group-item-custom:hover {
+    background-color: white;
+}
+
+.btn-custom {
+    background-color: #007bff;
+    border: none;
+    color: white;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-custom:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+#contact-form-section {
+    background: #0ac4f3;
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.footer-custom {
+    background-color: #212529;
+    color: #e9ecef;
+    animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
